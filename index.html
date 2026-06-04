@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">   
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            FoodExpress
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#cart">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Delicious Food Delivered To Your Door
+            </h1>
+
+            <p>
+                Fresh, Fast and Tasty Food Anytime.
+            </p>
+
+            <a href="#menu" class="hero-btn">
+                Order Now
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Search -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Food..."
+        >
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+
+        <button class="filter-btn active" data-category="All">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="Burger">
+            Burger
+        </button>
+
+        <button class="filter-btn" data-category="Pizza">
+            Pizza
+        </button>
+
+        <button class="filter-btn" data-category="Pasta">
+            Pasta
+        </button>
+
+        <button class="filter-btn" data-category="Drinks">
+            Drinks
+        </button>
+
+        <button class="filter-btn" data-category="Dessert">
+            Dessert
+        </button>
+
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="menu">
+
+        <h2>Popular Foods</h2>
+
+        <div id="foodContainer" class="food-container">
+
+        </div>
+
+    </section>
+
+    <!-- Cart -->
+    <section id="cart" class="cart-section">
+
+        <h2>Your Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <h3>
+                Total :
+                ₹<span id="cartTotal">0</span>
+            </h3>
+
+            <button id="placeOrderBtn">
+                Place Order
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Order Popup -->
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h2>Order Confirmed</h2>
+
+            <p>
+                Thank you for ordering with us.
+            </p>
+
+            <button id="closePopup">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+    <script src="theme.js"></script>
+
+</body>
+</html>
